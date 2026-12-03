@@ -7,11 +7,10 @@ permalink: /journal-reading-club/
 
 # Next meeting
 
-The next meeting will be on **Wednesday 5th December 2026** and we will
+The next meeting will be on **Wednesday 9th December 2026** and we will
 be reading the following paper:
 
-Gong, S., Chen, Q., Chen, B., Zhang, W., Gao, Y., & Peng, X. (2026). AutoHIL: LLM-Based ECU Functional Test Generation through Domain Knowledge Augmentation. Proc. ACM Softw. Eng., 3(ISSTA), ISSTA064:1470-ISSTA064:1491. <https://doi.org/10.1145/3832155>
-
+Sharma, S., Frazier, P. I., & Astudillo, R. (2026). Generate and Select: Bayesian Optimization over LLM-Proposed Candidates. <https://openreview.net/pdf?id=ZrnjVnKpMe>. Submitted for ICLR 2027 but then withdrawn. 
 
 Teams join link is
 [here](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MmYwZTIwZmUtODA5Ny00ODZiLTg4MWQtMDQ3ZTU0ODNiOTdj%40thread.v2/0?context=%7b%22Tid%22%3a%224b18ab9a-3765-4abe-ac7c-0e0d398afd4f%22%2c%22Oid%22%3a%22a1b6f125-52fd-4586-90e4-b11954f89da9%22%7d)
@@ -57,6 +56,10 @@ Yes there is! It's
 [here](https://teams.microsoft.com/l/team/19%3ARgtue_01xh-2pKz0B_b5Wy02cFYaRRXbVbgPIRLTEJA1%40thread.tacv2/conversations?groupId=b8cb7489-de49-4fa7-ab9b-626df41b9f98&tenantId=4b18ab9a-3765-4abe-ac7c-0e0d398afd4f).
 
 # 2026
+
+## December
+
+Gong, S., Chen, Q., Chen, B., Zhang, W., Gao, Y., & Peng, X. (2026). AutoHIL: LLM-Based ECU Functional Test Generation through Domain Knowledge Augmentation. Proc. ACM Softw. Eng., 3(ISSTA), ISSTA064:1470-ISSTA064:1491. <https://doi.org/10.1145/3832155>
 
 ## November 
 
